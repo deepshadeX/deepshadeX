@@ -1,6 +1,7 @@
 ![Deepanshu Jain — Full-Stack Developer and Product Builder](banner.svg)
 
 <p align="center">
+  <a href="https://lumenvoid.freedev.app/">LumenVoid • Portfolio</a> ·
   <a href="https://www.linkedin.com/in/deepanshu-jain-a30518253/">LinkedIn</a> ·
   <a href="mailto:jain10666@gmail.com">Email</a>
 </p>
@@ -11,7 +12,7 @@ I build practical web applications, backend systems and digital products for rea
 
 - **Core stack:** PHP, MySQL, JavaScript, HTML, CSS and Python
 - **Focus:** REST APIs, authentication, database design, dashboards and responsive UI
-- **Currently working on:** LumenVoid, my personal developer portfolio and product showcase
+- **Currently working on:** [LumenVoid](https://lumenvoid.freedev.app/), my independent web design and development studio and project showcase
 - **Open to:** remote development opportunities, freelance projects and technical collaborations
 
 ## Selected work
