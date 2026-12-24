@@ -30,6 +30,7 @@ These are public project references from my work. The sites may have evolved sin
 
 | Repository | What to explore |
 | :--- | :--- |
+| [TaskFlow Demo](https://github.com/deepshadeX/taskflow-demo) | Independent, locally runnable PHP workflow dashboard with task creation, status updates, live metrics and tested JSON persistence |
 | [JSA India website showcase](https://github.com/Lumen-void/jsa-india-website-showcase) | Corporate website showcase with regulatory updates, case studies and inquiry flows |
 | [Foodily](https://github.com/Lumen-void/foodily) | Multi-city tiffin platform with mobile, admin and API components |
 | [Performance Calculator](https://github.com/Lumen-void/performance-calculator) | PHP task assignment, submissions and performance analytics |
