@@ -26,6 +26,17 @@ I build practical web applications, backend systems and digital products for rea
 
 These are public project references from my work. The sites may have evolved since my contributions.
 
+## Public GitHub projects
+
+| Repository | What to explore |
+| :--- | :--- |
+| [JSA India website showcase](https://github.com/Lumen-void/jsa-india-website-showcase) | Corporate website showcase with regulatory updates, case studies and inquiry flows |
+| [Foodily](https://github.com/Lumen-void/foodily) | Multi-city tiffin platform with mobile, admin and API components |
+| [Performance Calculator](https://github.com/Lumen-void/performance-calculator) | PHP task assignment, submissions and performance analytics |
+| [FinReady static showcase](https://github.com/Lumen-void/finready-static-showcase) | Frontend showcase of a finance and learning platform |
+| [Projects index](https://github.com/Lumen-void/projects) | Project references, technologies and summaries |
+| [The Garden Store project](https://github.com/Lumen-void/thegardenstore) | E-commerce project overview and public website reference |
+
 ## Other applications and tools
 
 | Project | Focus |
